@@ -32,7 +32,15 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" className={`${fraunces.variable} ${plusJakarta.variable}`}>
-      <body className="antialiased selection:bg-teal-500/20 selection:text-teal-900">
+      <head>
+        <meta name="color-scheme" content="light dark" />
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `try{var m=document.querySelector('meta[name="color-scheme"]');if(m)m.content=localStorage.getItem("color-scheme")||"light dark"}catch(e){}`,
+          }}
+        />
+      </head>
+      <body className="antialiased selection:bg-teal-500/20 selection:text-teal-900 dark:selection:text-teal-200">
         <ScrollProgressFallback />
         <Navbar />
         <main id="main-content">{children}</main>

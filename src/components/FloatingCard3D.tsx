@@ -71,7 +71,7 @@ export function FloatingCard3D({
       className={`card-3d group relative flex h-full flex-col overflow-hidden rounded-3xl border transition-shadow duration-300 ${
         dark
           ? "border-white/12 bg-[#141c2f]/90 text-slate-100 shadow-2xl shadow-black/40 hover:border-[#e2a890]/50"
-          : "border-slate-200/80 bg-white text-slate-900 shadow-lg shadow-slate-900/5 hover:border-teal-500/40 hover:shadow-xl hover:shadow-teal-900/10"
+          : "border-slate-200/80 bg-white text-slate-900 shadow-lg shadow-slate-900/5 hover:border-teal-500/40 hover:shadow-xl hover:shadow-teal-900/10 dark:border-white/12 dark:bg-[#101726] dark:text-slate-100 dark:shadow-black/40 dark:hover:border-teal-400/40"
       } ${floatClass} ${className}`}
     >
       {/* Dynamic pointer spotlight */}
@@ -123,7 +123,7 @@ export function FloatingCard3D({
         <div className="flex items-start justify-between gap-3">
           <h3
             className={`font-display text-xl sm:text-2xl font-medium leading-snug ${
-              dark ? "text-white" : "text-slate-900"
+              dark ? "text-white" : "text-slate-900 dark:text-white"
             }`}
           >
             {title}
@@ -134,7 +134,7 @@ export function FloatingCard3D({
               className={`flex h-9 w-9 shrink-0 items-center justify-center rounded-full border transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 ${
                 dark
                   ? "border-white/15 bg-white/5 text-[#e2a890]"
-                  : "border-slate-200 bg-slate-50 text-teal-700"
+                  : "border-slate-200 bg-slate-50 text-teal-700 dark:border-white/15 dark:bg-white/5 dark:text-teal-300"
               }`}
             >
               <ArrowUpRight className="h-4 w-4" />
@@ -144,7 +144,7 @@ export function FloatingCard3D({
 
         <p
           className={`mt-2 text-sm leading-relaxed ${
-            dark ? "text-slate-300" : "text-slate-600"
+            dark ? "text-slate-300" : "text-slate-600 dark:text-slate-300"
           }`}
         >
           {subtitle}
@@ -158,7 +158,7 @@ export function FloatingCard3D({
                 className={`rounded-full px-2.5 py-1 text-[11px] font-medium ${
                   dark
                     ? "bg-white/8 text-slate-200 border border-white/10"
-                    : "bg-slate-100 text-slate-700 border border-slate-200/70"
+                    : "bg-slate-100 text-slate-700 border border-slate-200/70 dark:bg-white/8 dark:text-slate-200 dark:border-white/10"
                 }`}
               >
                 {item}

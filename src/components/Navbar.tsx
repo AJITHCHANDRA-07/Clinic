@@ -5,6 +5,7 @@ import { usePathname } from "next/navigation";
 import { useState, useEffect } from "react";
 import { Phone, Menu, X, Sparkles, Calendar } from "lucide-react";
 import { CLINIC_INFO } from "@/data/clinicData";
+import { ThemeToggle } from "@/components/ThemeToggle";
 
 const NAV_LINKS = [
   { href: "/", label: "Home" },
@@ -93,6 +94,8 @@ export function Navbar() {
               <Calendar className="h-3.5 w-3.5" aria-hidden="true" />
               <span>Book Slot</span>
             </Link>
+
+            <ThemeToggle />
 
             <button
               type="button"

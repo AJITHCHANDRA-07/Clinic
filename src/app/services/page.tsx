@@ -11,7 +11,7 @@ export const metadata = {
 
 export default function ServicesPage() {
   return (
-    <div className="bg-[#faf8f5]">
+    <div className="bg-[#faf8f5] dark:bg-[#070b14]">
       <section className="bg-[#0b101d] py-16 sm:py-24 text-white">
         <div className="mx-auto max-w-7xl px-5 sm:px-8">
           <p className="text-xs font-semibold uppercase tracking-widest text-[#e2a890] mb-3">
@@ -43,30 +43,30 @@ export default function ServicesPage() {
             ))}
           </div>
 
-          <div className="rounded-3xl border border-slate-200 bg-white p-8 sm:p-10 shadow-sm flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+          <div className="rounded-3xl border border-slate-200 dark:border-white/12 bg-white dark:bg-[#101726] p-8 sm:p-10 shadow-sm flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
             <div className="space-y-2 max-w-2xl">
-              <div className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-teal-700">
+              <div className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-teal-700 dark:text-teal-400">
                 <CheckCircle2 className="h-4 w-4" aria-hidden="true" />
                 <span>Personalized Treatment Plans</span>
               </div>
-              <h2 className="font-display text-2xl sm:text-3xl text-slate-900">
+              <h2 className="font-display text-2xl sm:text-3xl text-slate-900 dark:text-white">
                 Not sure which treatment fits your concern?
               </h2>
-              <p className="text-sm sm:text-base text-slate-600">
+              <p className="text-sm sm:text-base text-slate-600 dark:text-slate-300">
                 Book a consultation so Dr. Vivek can examine your skin or hair and recommend a safe, evidence-based protocol.
               </p>
             </div>
             <div className="flex flex-wrap gap-3 shrink-0">
               <Link
                 href="/book"
-                className="inline-flex items-center gap-2 rounded-full bg-slate-900 px-6 py-3.5 text-sm font-semibold text-white transition hover:bg-slate-800"
+                className="inline-flex items-center gap-2 rounded-full bg-slate-900 dark:bg-gradient-to-r dark:from-[#e2a890] dark:to-[#f6d5c7] px-6 py-3.5 text-sm font-semibold text-white dark:text-slate-950 transition hover:bg-slate-800"
               >
                 <Calendar className="h-4 w-4" aria-hidden="true" />
                 <span>Book Slot</span>
               </Link>
               <Link
                 href="/lasers"
-                className="inline-flex items-center gap-2 rounded-full border border-slate-300 px-6 py-3.5 text-sm font-semibold text-slate-800 transition hover:bg-slate-50"
+                className="inline-flex items-center gap-2 rounded-full border border-slate-300 dark:border-white/20 px-6 py-3.5 text-sm font-semibold text-slate-800 dark:text-slate-100 transition hover:bg-slate-50 dark:hover:bg-white/10"
               >
                 <span>Explore Lasers</span>
                 <ArrowRight className="h-4 w-4" aria-hidden="true" />

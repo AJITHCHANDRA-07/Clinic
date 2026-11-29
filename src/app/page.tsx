@@ -116,19 +116,19 @@ export default function HomePage() {
         <div className="mx-auto max-w-7xl px-5 sm:px-8">
           <div className="flex flex-col justify-between gap-6 md:flex-row md:items-end mb-12">
             <div className="max-w-xl">
-              <p className="text-xs font-semibold uppercase tracking-widest text-teal-700 mb-2">
+              <p className="text-xs font-semibold uppercase tracking-widest text-teal-700 dark:text-teal-400 mb-2">
                 Clinical Specialties
               </p>
-              <h2 className="font-display text-3xl sm:text-5xl font-normal text-slate-900">
+              <h2 className="font-display text-3xl sm:text-5xl font-normal text-slate-900 dark:text-white">
                 Everything your skin and hair need
               </h2>
-              <p className="mt-3 text-base text-slate-600">
+              <p className="mt-3 text-base text-slate-600 dark:text-slate-300">
                 Five core dermatology services, all led personally by Dr. Kallem Vivek Reddy.
               </p>
             </div>
             <Link
               href="/services"
-              className="inline-flex items-center gap-2 text-sm font-semibold text-teal-700 hover:text-teal-900 transition"
+              className="inline-flex items-center gap-2 text-sm font-semibold text-teal-700 dark:text-teal-400 hover:text-teal-900 dark:hover:text-teal-300 transition"
             >
               <span>View all treatments</span>
               <ArrowRight className="h-4 w-4" aria-hidden="true" />
@@ -169,13 +169,13 @@ export default function HomePage() {
       <section className="pb-20 sm:pb-28">
         <div className="mx-auto max-w-7xl px-5 sm:px-8">
           <div className="mx-auto max-w-2xl text-center mb-10">
-            <p className="text-xs font-semibold uppercase tracking-widest text-teal-700 mb-2">
+            <p className="text-xs font-semibold uppercase tracking-widest text-teal-700 dark:text-teal-400 mb-2">
               Visual Guide
             </p>
-            <h2 className="font-display text-3xl sm:text-4xl font-normal text-slate-900">
+            <h2 className="font-display text-3xl sm:text-4xl font-normal text-slate-900 dark:text-white">
               Drag to see the difference
             </h2>
-            <p className="mt-2 text-slate-600">
+            <p className="mt-2 text-slate-600 dark:text-slate-300">
               An interactive illustration of how targeted dermatology care evens tone and clears marks.
             </p>
           </div>
@@ -234,7 +234,7 @@ export default function HomePage() {
         <div className="mx-auto grid max-w-7xl items-center gap-12 px-5 sm:px-8 lg:grid-cols-12">
           <div className="lg:col-span-5">
             <div className="perspective-stage">
-              <div className="card-3d relative overflow-hidden rounded-[2.5rem] border border-slate-200 bg-[#0b101d] p-2 shadow-2xl">
+              <div className="card-3d relative overflow-hidden rounded-[2.5rem] border border-slate-200 dark:border-white/12 bg-[#0b101d] p-2 shadow-2xl">
                 <div className="relative aspect-[4/5] overflow-hidden rounded-[2rem]">
                   <img
                     src={CLINIC_INFO.doctor.image}
@@ -257,13 +257,13 @@ export default function HomePage() {
           </div>
 
           <div className="lg:col-span-7 space-y-6">
-            <p className="text-xs font-semibold uppercase tracking-widest text-teal-700">
+            <p className="text-xs font-semibold uppercase tracking-widest text-teal-700 dark:text-teal-400">
               Lead Consultant
             </p>
-            <h2 className="font-display text-3xl sm:text-5xl font-normal text-slate-900">
+            <h2 className="font-display text-3xl sm:text-5xl font-normal text-slate-900 dark:text-white">
               Meet {CLINIC_INFO.doctor.name}
             </h2>
-            <p className="text-base sm:text-lg leading-relaxed text-slate-600">
+            <p className="text-base sm:text-lg leading-relaxed text-slate-600 dark:text-slate-300">
               {CLINIC_INFO.doctor.bio}
             </p>
 
@@ -271,36 +271,36 @@ export default function HomePage() {
               {CLINIC_INFO.doctor.credentials.map((cred) => (
                 <span
                   key={cred}
-                  className="inline-flex items-center gap-1.5 rounded-full border border-slate-200 bg-white px-4 py-2 text-sm font-semibold text-slate-800 shadow-xs"
+                  className="inline-flex items-center gap-1.5 rounded-full border border-slate-200 dark:border-white/12 bg-white dark:bg-[#101726] px-4 py-2 text-sm font-semibold text-slate-800 dark:text-slate-100 shadow-xs"
                 >
-                  <CheckCircle2 className="h-4 w-4 text-teal-600" aria-hidden="true" />
+                  <CheckCircle2 className="h-4 w-4 text-teal-600 dark:text-teal-400" aria-hidden="true" />
                   {cred}
                 </span>
               ))}
             </div>
 
-            <div className="rounded-2xl border border-slate-200 bg-white p-6 shadow-xs space-y-3">
+            <div className="rounded-2xl border border-slate-200 dark:border-white/12 bg-white dark:bg-[#101726] p-6 shadow-xs space-y-3">
               <div>
-                <p className="font-semibold text-slate-900">{CLINIC_INFO.timings.weekdays}</p>
-                <p className="text-sm text-slate-600">{CLINIC_INFO.timings.weekdayHours}</p>
+                <p className="font-semibold text-slate-900 dark:text-white">{CLINIC_INFO.timings.weekdays}</p>
+                <p className="text-sm text-slate-600 dark:text-slate-300">{CLINIC_INFO.timings.weekdayHours}</p>
               </div>
-              <div className="border-t border-slate-100 pt-3">
-                <p className="font-semibold text-slate-900">{CLINIC_INFO.timings.sunday}</p>
-                <p className="text-sm text-slate-600">{CLINIC_INFO.timings.sundayHours}</p>
+              <div className="border-t border-slate-100 dark:border-white/10 pt-3">
+                <p className="font-semibold text-slate-900 dark:text-white">{CLINIC_INFO.timings.sunday}</p>
+                <p className="text-sm text-slate-600 dark:text-slate-300">{CLINIC_INFO.timings.sundayHours}</p>
               </div>
             </div>
 
             <div className="flex flex-wrap gap-3 pt-2">
               <Link
                 href="/book"
-                className="inline-flex items-center gap-2 rounded-full bg-slate-900 px-6 py-3.5 text-sm font-semibold text-white transition hover:bg-slate-800"
+                className="inline-flex items-center gap-2 rounded-full bg-slate-900 dark:bg-gradient-to-r dark:from-[#e2a890] dark:to-[#f6d5c7] px-6 py-3.5 text-sm font-semibold text-white dark:text-slate-950 transition hover:bg-slate-800"
               >
                 <Calendar className="h-4 w-4" aria-hidden="true" />
                 <span>Book Consultation</span>
               </Link>
               <Link
                 href="/about"
-                className="inline-flex items-center gap-2 rounded-full border border-slate-300 bg-white px-6 py-3.5 text-sm font-semibold text-slate-800 transition hover:bg-slate-50"
+                className="inline-flex items-center gap-2 rounded-full border border-slate-300 dark:border-white/20 bg-white dark:bg-white/5 px-6 py-3.5 text-sm font-semibold text-slate-800 dark:text-slate-100 transition hover:bg-slate-50 dark:hover:bg-white/10"
               >
                 <span>Tour the Clinic</span>
                 <ArrowRight className="h-4 w-4" aria-hidden="true" />
@@ -311,13 +311,13 @@ export default function HomePage() {
       </section>
 
       {/* HOW YOUR VISIT WORKS */}
-      <section className="border-y border-slate-200/80 bg-white py-20 sm:py-24">
+      <section className="border-y border-slate-200/80 dark:border-white/10 bg-white dark:bg-[#0b101d] py-20 sm:py-24">
         <div className="mx-auto max-w-7xl px-5 sm:px-8">
           <div className="max-w-xl mb-12">
-            <p className="text-xs font-semibold uppercase tracking-widest text-teal-700 mb-2">
+            <p className="text-xs font-semibold uppercase tracking-widest text-teal-700 dark:text-teal-400 mb-2">
               Patient Journey
             </p>
-            <h2 className="font-display text-3xl sm:text-4xl font-normal text-slate-900">
+            <h2 className="font-display text-3xl sm:text-4xl font-normal text-slate-900 dark:text-white">
               How your visit works
             </h2>
           </div>
@@ -326,13 +326,13 @@ export default function HomePage() {
             {VISIT_STEPS.map((item) => (
               <div
                 key={item.step}
-                className="scroll-reveal rounded-3xl border border-slate-200 bg-[#faf8f5] p-6 transition hover:-translate-y-1 hover:shadow-md"
+                className="scroll-reveal rounded-3xl border border-slate-200 dark:border-white/12 bg-[#faf8f5] dark:bg-[#141c2f] p-6 transition hover:-translate-y-1 hover:shadow-md"
               >
-                <span className="inline-flex h-11 w-11 items-center justify-center rounded-full border-2 border-teal-600 bg-white text-sm font-bold text-teal-700">
+                <span className="inline-flex h-11 w-11 items-center justify-center rounded-full border-2 border-teal-600 dark:border-teal-400 bg-white dark:bg-[#0b101d] text-sm font-bold text-teal-700 dark:text-teal-300">
                   {item.step}
                 </span>
-                <h3 className="font-display mt-5 text-xl text-slate-900">{item.title}</h3>
-                <p className="mt-2 text-sm leading-relaxed text-slate-600">
+                <h3 className="font-display mt-5 text-xl text-slate-900 dark:text-white">{item.title}</h3>
+                <p className="mt-2 text-sm leading-relaxed text-slate-600 dark:text-slate-300">
                   {item.description}
                 </p>
               </div>
@@ -345,10 +345,10 @@ export default function HomePage() {
       <section className="py-20 sm:py-24">
         <div className="mx-auto max-w-3xl px-5 sm:px-8">
           <div className="text-center mb-10">
-            <p className="text-xs font-semibold uppercase tracking-widest text-teal-700 mb-2">
+            <p className="text-xs font-semibold uppercase tracking-widest text-teal-700 dark:text-teal-400 mb-2">
               Questions
             </p>
-            <h2 className="font-display text-3xl sm:text-4xl font-normal text-slate-900">
+            <h2 className="font-display text-3xl sm:text-4xl font-normal text-slate-900 dark:text-white">
               Common questions
             </h2>
           </div>
@@ -357,16 +357,16 @@ export default function HomePage() {
             {FAQS.map((faq) => (
               <details
                 key={faq.question}
-                className="group rounded-2xl border border-slate-200 bg-white transition open:border-teal-500/60 open:shadow-md"
+                className="group rounded-2xl border border-slate-200 dark:border-white/12 bg-white dark:bg-[#101726] transition open:border-teal-500/60 open:shadow-md"
               >
-                <summary className="flex cursor-pointer list-none items-center justify-between gap-4 px-6 py-5 font-semibold text-slate-900">
+                <summary className="flex cursor-pointer list-none items-center justify-between gap-4 px-6 py-5 font-semibold text-slate-900 dark:text-white">
                   <span>{faq.question}</span>
                   <ChevronDown
-                    className="h-5 w-5 shrink-0 text-teal-600 transition-transform duration-300 group-open:rotate-180"
+                    className="h-5 w-5 shrink-0 text-teal-600 dark:text-teal-400 transition-transform duration-300 group-open:rotate-180"
                     aria-hidden="true"
                   />
                 </summary>
-                <p className="px-6 pb-5 text-sm leading-relaxed text-slate-600">
+                <p className="px-6 pb-5 text-sm leading-relaxed text-slate-600 dark:text-slate-300">
                   {faq.answer}
                 </p>
               </details>
