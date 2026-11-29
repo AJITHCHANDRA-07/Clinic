@@ -52,11 +52,7 @@ export default function HomePage() {
             </h1>
 
             <p className="max-w-xl text-base leading-relaxed text-slate-300 sm:text-lg">
-              Medical dermatology, precision lasers and cosmetic treatments in LB Nagar, with{" "}
-              <strong className="font-semibold text-white">
-                {CLINIC_INFO.doctor.name}, MBBS, MD (Dermatology)
-              </strong>
-              .
+              Medical dermatology, precision lasers and cosmetic treatments.
             </p>
 
             <div className="flex flex-wrap gap-3 pt-2">
