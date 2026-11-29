@@ -16,11 +16,11 @@ import {
   VISIT_STEPS,
   FAQS,
 } from "@/data/clinicData";
-import { ThreeHeroScene } from "@/components/ThreeHeroScene";
 import { FloatingCard3D } from "@/components/FloatingCard3D";
 import { MarqueeStrip } from "@/components/MarqueeStrip";
 import { BeforeAfterSlider } from "@/components/BeforeAfterSlider";
 import { BookingForm } from "@/components/BookingForm";
+import { DirectAppointmentSlideWindow } from "@/components/DirectAppointmentSlideWindow";
 
 export default function HomePage() {
   return (
@@ -90,30 +90,12 @@ export default function HomePage() {
             </div>
           </div>
 
-          {/* 3D WebGL Canvas + Floating Glass Cards */}
-          <div className="relative lg:col-span-5 heavy-3d-section">
-            <ThreeHeroScene />
-
-            {/* Floating Card 1 */}
-            <div className="animate-float-slow pointer-events-none absolute left-0 top-6 hidden rounded-2xl border border-white/20 bg-[#141c2f]/80 px-4 py-3 backdrop-blur-xl shadow-xl sm:block">
-              <p className="text-xs font-semibold text-[#f6d5c7]">Q-Switched Nd:YAG</p>
-              <p className="text-[11px] text-slate-300">Pigmentation & tattoos</p>
-            </div>
-
-            {/* Floating Card 2 */}
-            <div className="animate-float-delayed pointer-events-none absolute -right-2 top-1/2 hidden rounded-2xl border border-white/20 bg-[#141c2f]/80 px-4 py-3 backdrop-blur-xl shadow-xl sm:block">
-              <p className="text-xs font-semibold text-teal-300">Fractional CO₂</p>
-              <p className="text-[11px] text-slate-300">Scars & resurfacing</p>
-            </div>
-
-            {/* Floating Card 3 */}
-            <div className="animate-float-third pointer-events-none absolute bottom-6 left-6 hidden rounded-2xl border border-white/20 bg-[#141c2f]/80 px-4 py-3 backdrop-blur-xl shadow-xl sm:block">
-              <p className="text-xs font-semibold text-sky-300">Diode Laser</p>
-              <p className="text-[11px] text-slate-300">Hair reduction</p>
-            </div>
+          {/* Hero Consultation Image + Floating Laser Cards + Slide-Window Button */}
+          <div className="relative lg:col-span-5">
+            <DirectAppointmentSlideWindow />
 
             {/* Mobile Floating Laser Cards Row */}
-            <div className="mt-3 grid grid-cols-3 gap-2 sm:hidden">
+            <div className="mt-3 grid grid-cols-3 gap-2">
               <div className="rounded-2xl border border-white/15 bg-[#141c2f]/90 p-3 text-center">
                 <p className="text-[11px] font-semibold text-[#f6d5c7]">Nd:YAG</p>
                 <p className="mt-0.5 text-[10px] text-slate-300">Pigmentation</p>

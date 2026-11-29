@@ -201,3 +201,38 @@
   border: 0 !important;
   white-space: nowrap !important;
 }
+
+/* Attractive animated slide-window CTA button */
+@media (prefers-reduced-motion: no-preference) {
+  @keyframes cta-shimmer-sweep {
+    0% {
+      transform: translateX(-120%);
+    }
+    55%, 100% {
+      transform: translateX(120%);
+    }
+  }
+
+  @keyframes cta-arrow-slide {
+    0%, 100% {
+      transform: translateX(0);
+    }
+    50% {
+      transform: translateX(5px);
+    }
+  }
+
+  .cta-shimmer {
+    background: linear-gradient(
+      110deg,
+      transparent 25%,
+      rgba(255, 255, 255, 0.55) 50%,
+      transparent 75%
+    );
+    animation: cta-shimmer-sweep 3.2s ease-in-out infinite;
+  }
+
+  .cta-arrow-nudge {
+    animation: cta-arrow-slide 1.8s ease-in-out infinite;
+  }
+}

@@ -45,15 +45,18 @@ export function Navbar() {
             href="/"
             className="group flex items-center gap-3 text-left focus-visible:outline-2"
           >
-            <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-gradient-to-br from-teal-400/20 to-[#e2a890]/20 border border-white/15 text-[#e2a890] transition-transform duration-300 group-hover:scale-105">
+            <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-gradient-to-br from-teal-400/20 to-[#e2a890]/20 border border-white/15 text-[#e2a890] transition-transform duration-300 group-hover:scale-105">
               <Sparkles className="h-5 w-5" aria-hidden="true" />
             </span>
-            <span>
-              <span className="font-display block text-base sm:text-lg font-medium leading-tight tracking-tight text-white">
-                {CLINIC_INFO.name}
+            <span className="leading-tight">
+              <span className="block text-xs font-bold tracking-wide text-[#f6d5c7]">
+                {CLINIC_INFO.doctor.name}
               </span>
-              <span className="block text-[11px] font-medium tracking-wider uppercase text-slate-400">
-                LB Nagar · Hyderabad
+              <span className="font-display block text-sm sm:text-base font-medium text-white">
+                Skin &amp; Hair Clinic
+              </span>
+              <span className="block text-[10px] font-medium tracking-wider uppercase text-teal-300/85">
+                Sagar X Road, LB Nagar · Hyderabad
               </span>
             </span>
           </Link>
