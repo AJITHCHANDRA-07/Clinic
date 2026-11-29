@@ -50,12 +50,12 @@ export function DirectAppointmentSlideWindow() {
       <div className="space-y-4">
         {/* Hero Consultation Suite Image Card */}
         <div className="group relative overflow-hidden rounded-3xl border border-white/15 bg-[#141c2f] shadow-2xl">
-          <div className="relative aspect-[4/3] w-full overflow-hidden">
+          <div className="relative aspect-[16/9] w-full overflow-hidden">
             <img
-              src="/images/clinic-interior.jpg"
-              alt="Dr. Vivek’s Skin & Hair Clinic consultation suite at Sagar X Road, LB Nagar"
-              width={1200}
-              height={900}
+              src="/images/doctor-consultation.jpg"
+              alt="Dr. Vivek consulting a patient in Dr. Vivek’s Skin and Hair Clinic"
+              width={1408}
+              height={768}
               decoding="async"
               loading="eager"
               fetchPriority="high"

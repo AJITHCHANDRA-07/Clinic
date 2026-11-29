@@ -49,14 +49,11 @@ export function Navbar() {
               <Sparkles className="h-5 w-5" aria-hidden="true" />
             </span>
             <span className="leading-tight">
-              <span className="block text-xs font-bold tracking-wide text-[#f6d5c7]">
-                {CLINIC_INFO.doctor.name}
+              <span className="font-display block text-lg sm:text-xl font-semibold tracking-tight text-[#f6d5c7]">
+                Dr. Vivek’s
               </span>
-              <span className="font-display block text-sm sm:text-base font-medium text-white">
+              <span className="block text-[11px] font-medium tracking-wide text-slate-300">
                 Skin &amp; Hair Clinic
-              </span>
-              <span className="block text-[10px] font-medium tracking-wider uppercase text-teal-300/85">
-                Sagar X Road, LB Nagar · Hyderabad
               </span>
             </span>
           </Link>
